@@ -69,6 +69,37 @@ Possible monetization:
 
 The current version was intentionally built to solve one problem exceptionally well rather than becoming another all-in-one PDF suite.
 
+##Tech Stack
+Frontend
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+Backend
+- Supabase
+
+Database
+- PostgreSQL (Supabase)
+
+Authentication
+- Supabase Authentication
+
+Storage
+- Supabase Storage
+
+Hosting
+- Netlify
+
+Analytics
+- Google Analytics 4
+- Google Tag Manager
+
+SEO
+- XML Sitemap
+- Search Console verified
+- Meta tags
+
 ## Source Code
 
 The source code is private.
