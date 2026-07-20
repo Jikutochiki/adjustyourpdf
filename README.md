@@ -70,35 +70,41 @@ Possible monetization:
 The current version was intentionally built to solve one problem exceptionally well rather than becoming another all-in-one PDF suite.
 
 ##Tech Stack
+
 Frontend
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
+React 19
+TypeScript
+Vite
+React Router 7
+Tailwind CSS
+Radix UI
+React Hook Form
+TanStack React Query
+Recharts
+GSAP
+Three.js / React Three Fiber
 
 Backend
-- Supabase
-
+Hono (Node.js)
+tRPC
+Drizzle ORM
 Database
-- PostgreSQL (Supabase)
-
-Authentication
-- Supabase Authentication
-
+MySQL (via mysql2 + Drizzle)
+PDF
+pdf-lib
+pdfjs-dist
+Validation
+Zod
 Storage
-- Supabase Storage
-
-Hosting
-- Netlify
-
+AWS S3 compatible storage (the project includes the AWS S3 SDK)
+Deployment
+Netlify 
 Analytics
-- Google Analytics 4
-- Google Tag Manager
-
+Google Analytics 4
+Google Tag Manager
 SEO
-- XML Sitemap
-- Search Console verified
-- Meta tags
+Sitemap
+Google Search Console
 
 ## Source Code
 
